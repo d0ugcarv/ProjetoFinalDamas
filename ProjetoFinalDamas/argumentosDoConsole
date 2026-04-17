@@ -1,0 +1,26 @@
+Argumentos do Console:
+    -jogar: inicia jogo
+
+    -carregar <nome do save sem extensão>: carrega save de jogo
+
+    -gui: implementação em data futura
+
+    -histórico <nome do historico sem extensão>: deve estar no mesmo diretorio da 
+                                                 pasta save para carregar histórico
+    
+
+    // cor branco foi excluida das cores possíveis para a casa
+    // cores não podem ser repetidas
+    
+    -cordacasa <nome da cor da casa>: muda cor da casa preta
+
+    -cordojogador <nome da cor do jogador>: muda cor da peça do jogador 1
+
+    -cordoadversario <nome da cor do adversário>: muda cor da peça do jogador 2
+
+
+    -tipodojogador <int do 0 ao 2>: muda tipo de peça do jogador 1
+
+    -tipodoadversario <int do 0 ao 2>: muda tipo de peça do jogador 2
+
+0.3 - 100h
