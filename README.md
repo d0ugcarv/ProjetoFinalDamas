@@ -119,7 +119,4 @@ Escolha entre três modelos visuais diferentes! Cada tipo é identificado por um
 - [Console Card Game Maker (CCGM)](https://github.com/Clique33/ConsoleCardGameMaker)
 - [Releases do projeto](https://github.com/d0ugcarv/ProjetoFinalDamas/releases)
 
----
-
-**Desenvolvido como projeto acadêmico na UERJ.**
 
