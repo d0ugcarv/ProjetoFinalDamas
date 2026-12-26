@@ -34,16 +34,22 @@ Verifique a instalação pelo terminal:
 java -version
 ```
 
-### 📥 Download pela GitHub Releases
+### 📥 Download e execução pela GitHub Releases
+
+Para baixar e executar o jogo, siga as etapas abaixo:
 
 1. Acesse a página de [Releases do projeto](https://github.com/d0ugcarv/ProjetoFinalDamas/releases).
-2. Baixe o arquivo `ProjetoFinalDamas.jar`.
-3. Abra o terminal na pasta onde o arquivo foi baixado.
-4. Execute o jogo:
+2. Na versão desejada, baixe o arquivo `ProjetoFinalDamas.zip`.
+3. Localize o arquivo ZIP baixado e extraia seu conteúdo.
+4. Abra a pasta extraída e localize o arquivo `ProjetoFinalDamas.jar`.
+5. Abra um terminal nessa pasta.
+6. Execute o jogo com o comando:
 
 ```bash
-java -jar ProjetoFinalDamas.jar -jogar
+java -jar ./ProjetoFinalDamas.jar
 ```
+
+**Observação:** o arquivo ZIP já contém o jogo compilado, não sendo necessário compilar o código-fonte.
 
 ## ⌨️ Argumentos do console
 
