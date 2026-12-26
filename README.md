@@ -28,28 +28,26 @@ O projeto utiliza a micro-engine **Console Card Game Maker (CCGM)** e tem como o
 
 - Java instalado no computador.
 
-Verifique a instalação pelo terminal:
+Para verificar a instalação, execute no terminal:
 
 ```bash
 java -version
 ```
 
-### 📥 Download e execução pela GitHub Releases
-
-Para baixar e executar o jogo, siga as etapas abaixo:
+### 📥 Download e execução
 
 1. Acesse a página de [Releases do projeto](https://github.com/d0ugcarv/ProjetoFinalDamas/releases).
-2. Na versão desejada, baixe o arquivo `ProjetoFinalDamas.zip`.
-3. Localize o arquivo ZIP baixado e extraia seu conteúdo.
+2. Selecione a versão desejada e baixe o arquivo `ProjetoFinalDamas.zip`.
+3. Após o download, extraia o conteúdo do arquivo ZIP.
 4. Abra a pasta extraída e localize o arquivo `ProjetoFinalDamas.jar`.
-5. Abra um terminal nessa pasta.
-6. Execute o jogo com o comando:
+5. Abra um terminal no diretório onde está localizado o arquivo JAR.
+6. Execute o seguinte comando para iniciar o jogo:
 
 ```bash
 java -jar ./ProjetoFinalDamas.jar
 ```
 
-**Observação:** o arquivo ZIP já contém o jogo compilado, não sendo necessário compilar o código-fonte.
+**Observação:** o arquivo ZIP já contém a versão compilada do jogo, não sendo necessário compilar o código-fonte.
 
 ## ⌨️ Argumentos do console
 
